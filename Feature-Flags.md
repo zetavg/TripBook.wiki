@@ -1,0 +1,1 @@
+- `FF_SHOW_BOOK_INFO_REQUIRES_SIGN_IN`: 檢視書籍頁面需要登入。
