@@ -5,10 +5,16 @@
 ## Idea
 
 - [[Issue 種類|Issue Types]]
+- [[里程碑|Milestone]]
 
 ## 開發
 
+- [[Git Branch 慣例|Git Branch Conventions]]
+
 ## 測試
+
+- [[Staging Site|Staging Site]]
+- [[Review App|Review App]]
 
 ## 部署
 
